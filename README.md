@@ -13,14 +13,14 @@
   <h4>Database</h4>
   <img src="https://skillicons.dev/icons?i=mysql,postgresql,redis&theme=dark" />
 
-  <h4>Infra / DevOps</h4>
+  <h4>Infra / CI·CD</h4>
   <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux&theme=dark" />
 
-  <h4>AI</h4>
-  <img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" />
+  <h4>AI / ML</h4>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,scikitlearn&theme=dark" />
 
   <h4>Tools</h4>
-  <img src="https://skillicons.dev/icons?i=git,github,idea,postman,obsidian&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,obsidian&theme=dark" />
 </div>
 
 <div align="center">

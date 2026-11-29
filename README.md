@@ -30,11 +30,11 @@
 </div>
 
 <div align="center">
-  <h2> 👾 Contributions </h2>
+  <h2> 💣 Contributions </h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hunhee99/hunhee99/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hunhee99/hunhee99/output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/hunhee99/hunhee99/output/pacman-contribution-graph.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hunhee99/hunhee99/output/bomberman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hunhee99/hunhee99/output/bomberman-contribution-graph.svg">
+    <img alt="bomberman contribution graph" src="https://raw.githubusercontent.com/hunhee99/hunhee99/output/bomberman-contribution-graph.svg">
   </picture>
 </div>
 
